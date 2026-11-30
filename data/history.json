@@ -5618,7 +5618,7 @@
         "rank": 1,
         "openDt": "2026-11-18",
         "audiCnt": 45925,
-        "audiAcc": 623679,
+        "audiAcc": 623661,
         "scrnCnt": 1043,
         "showCnt": 3263
       },
@@ -5658,7 +5658,7 @@
         "rank": 5,
         "openDt": "2026-09-30",
         "audiCnt": 6677,
-        "audiAcc": 3116461,
+        "audiAcc": 3116460,
         "scrnCnt": 483,
         "showCnt": 803
       },
@@ -5720,7 +5720,7 @@
         "rank": 1,
         "openDt": "2026-11-18",
         "audiCnt": 93471,
-        "audiAcc": 717150,
+        "audiAcc": 717132,
         "scrnCnt": 1128,
         "showCnt": 3884
       },
@@ -5749,8 +5749,8 @@
         "movieNm": "극장판 치이카와: 인어 섬의 비밀",
         "rank": 4,
         "openDt": "2026-09-30",
-        "audiCnt": 26147,
-        "audiAcc": 3142608,
+        "audiCnt": 26146,
+        "audiAcc": 3142606,
         "scrnCnt": 652,
         "showCnt": 1345
       },
@@ -5799,10 +5799,10 @@
         "movieNm": "미트 페어런츠 4",
         "rank": 9,
         "openDt": "2026-11-25",
-        "audiCnt": 3918,
-        "audiAcc": 20781,
+        "audiCnt": 3916,
+        "audiAcc": 20779,
         "scrnCnt": 370,
-        "showCnt": 488
+        "showCnt": 487
       },
       {
         "movieCd": "20268441",
@@ -5814,7 +5814,109 @@
         "scrnCnt": 38,
         "showCnt": 40
       }
+    ],
+    "20261129": [
+      {
+        "movieCd": "20247221",
+        "movieNm": "폭설",
+        "rank": 1,
+        "openDt": "2026-11-18",
+        "audiCnt": 85781,
+        "audiAcc": 802913,
+        "scrnCnt": 1117,
+        "showCnt": 3730
+      },
+      {
+        "movieCd": "20264608",
+        "movieNm": "헥스: 마녀왕국",
+        "rank": 2,
+        "openDt": "2026-11-25",
+        "audiCnt": 54095,
+        "audiAcc": 162559,
+        "scrnCnt": 1066,
+        "showCnt": 2998
+      },
+      {
+        "movieCd": "20261807",
+        "movieNm": "극장판 치이카와: 인어 섬의 비밀",
+        "rank": 3,
+        "openDt": "2026-09-30",
+        "audiCnt": 26880,
+        "audiAcc": 3169486,
+        "scrnCnt": 645,
+        "showCnt": 1292
+      },
+      {
+        "movieCd": "20244970",
+        "movieNm": "슬픈 열대",
+        "rank": 4,
+        "openDt": "2026-11-25",
+        "audiCnt": 25487,
+        "audiAcc": 133550,
+        "scrnCnt": 828,
+        "showCnt": 2507
+      },
+      {
+        "movieCd": "20267121",
+        "movieNm": "헝거게임 50번째 추첨의 날",
+        "rank": 5,
+        "openDt": "2026-11-18",
+        "audiCnt": 11598,
+        "audiAcc": 153644,
+        "scrnCnt": 536,
+        "showCnt": 753
+      },
+      {
+        "movieCd": "20264957",
+        "movieNm": "폴2: 데드포인트",
+        "rank": 6,
+        "openDt": "2026-11-11",
+        "audiCnt": 6742,
+        "audiAcc": 276693,
+        "scrnCnt": 428,
+        "showCnt": 589
+      },
+      {
+        "movieCd": "20268264",
+        "movieNm": "임영웅ㅣ아임 히어로 더 스타디움 2",
+        "rank": 7,
+        "openDt": "2026-11-18",
+        "audiCnt": 6022,
+        "audiAcc": 93331,
+        "scrnCnt": 139,
+        "showCnt": 297
+      },
+      {
+        "movieCd": "20050082",
+        "movieNm": "이터널 선샤인",
+        "rank": 8,
+        "openDt": "2005-11-10",
+        "audiCnt": 5126,
+        "audiAcc": 614784,
+        "scrnCnt": 130,
+        "showCnt": 210
+      },
+      {
+        "movieCd": "20158492",
+        "movieNm": "진격의 거인: 자유의 날개",
+        "rank": 9,
+        "openDt": "2015-12-10",
+        "audiCnt": 3579,
+        "audiAcc": 25162,
+        "scrnCnt": 147,
+        "showCnt": 211
+      },
+      {
+        "movieCd": "20263271",
+        "movieNm": "미트 페어런츠 4",
+        "rank": 10,
+        "openDt": "2026-11-25",
+        "audiCnt": 3337,
+        "audiAcc": 24116,
+        "scrnCnt": 359,
+        "showCnt": 457
+      }
     ]
   },
-  "lastCollectedKST": "2026-11-29T17:44:44+09:00"
+  "lastCollectedKST": "2026-11-30T18:51:23+09:00"
 }
