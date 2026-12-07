@@ -6331,8 +6331,8 @@
         "movieNm": "폭설",
         "rank": 1,
         "openDt": "2026-11-18",
-        "audiCnt": 34915,
-        "audiAcc": 961582,
+        "audiCnt": 34884,
+        "audiAcc": 961549,
         "scrnCnt": 1059,
         "showCnt": 3202
       },
@@ -6341,8 +6341,8 @@
         "movieNm": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
         "rank": 2,
         "openDt": "2026-12-03",
-        "audiCnt": 25549,
-        "audiAcc": 56420,
+        "audiCnt": 25547,
+        "audiAcc": 56418,
         "scrnCnt": 824,
         "showCnt": 2462
       },
@@ -6434,7 +6434,7 @@
         "rank": 1,
         "openDt": "2026-11-18",
         "audiCnt": 65674,
-        "audiAcc": 1027256,
+        "audiAcc": 1027223,
         "scrnCnt": 1060,
         "showCnt": 3763
       },
@@ -6444,7 +6444,7 @@
         "rank": 2,
         "openDt": "2026-12-03",
         "audiCnt": 62396,
-        "audiAcc": 118816,
+        "audiAcc": 118814,
         "scrnCnt": 885,
         "showCnt": 2793
       },
@@ -6463,8 +6463,8 @@
         "movieNm": "극장판 치이카와: 인어 섬의 비밀",
         "rank": 4,
         "openDt": "2026-09-30",
-        "audiCnt": 17874,
-        "audiAcc": 3208659,
+        "audiCnt": 17875,
+        "audiAcc": 3208660,
         "scrnCnt": 585,
         "showCnt": 1072
       },
@@ -6494,7 +6494,7 @@
         "rank": 7,
         "openDt": "2026-11-18",
         "audiCnt": 7378,
-        "audiAcc": 112710,
+        "audiAcc": 112709,
         "scrnCnt": 115,
         "showCnt": 217
       },
@@ -6503,10 +6503,10 @@
         "movieNm": "헝거게임 50번째 추첨의 날",
         "rank": 8,
         "openDt": "2026-11-18",
-        "audiCnt": 6521,
-        "audiAcc": 179373,
-        "scrnCnt": 340,
-        "showCnt": 431
+        "audiCnt": 6516,
+        "audiAcc": 179368,
+        "scrnCnt": 339,
+        "showCnt": 430
       },
       {
         "movieCd": "20269088",
@@ -6528,7 +6528,109 @@
         "scrnCnt": 142,
         "showCnt": 258
       }
+    ],
+    "20261206": [
+      {
+        "movieCd": "20268441",
+        "movieNm": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+        "rank": 1,
+        "openDt": "2026-12-03",
+        "audiCnt": 61144,
+        "audiAcc": 179958,
+        "scrnCnt": 889,
+        "showCnt": 2723
+      },
+      {
+        "movieCd": "20247221",
+        "movieNm": "폭설",
+        "rank": 2,
+        "openDt": "2026-11-18",
+        "audiCnt": 58316,
+        "audiAcc": 1085539,
+        "scrnCnt": 1027,
+        "showCnt": 3531
+      },
+      {
+        "movieCd": "20264608",
+        "movieNm": "헥스: 마녀왕국",
+        "rank": 3,
+        "openDt": "2026-11-25",
+        "audiCnt": 29356,
+        "audiAcc": 270557,
+        "scrnCnt": 843,
+        "showCnt": 1771
+      },
+      {
+        "movieCd": "20261807",
+        "movieNm": "극장판 치이카와: 인어 섬의 비밀",
+        "rank": 4,
+        "openDt": "2026-09-30",
+        "audiCnt": 19069,
+        "audiAcc": 3227729,
+        "scrnCnt": 586,
+        "showCnt": 1053
+      },
+      {
+        "movieCd": "20267848",
+        "movieNm": "아기상어 크리스마스 스페셜: 산타 선발 대회",
+        "rank": 5,
+        "openDt": "2026-12-05",
+        "audiCnt": 16730,
+        "audiAcc": 34529,
+        "scrnCnt": 330,
+        "showCnt": 775
+      },
+      {
+        "movieCd": "20244970",
+        "movieNm": "슬픈 열대",
+        "rank": 6,
+        "openDt": "2026-11-25",
+        "audiCnt": 7973,
+        "audiAcc": 195051,
+        "scrnCnt": 605,
+        "showCnt": 1069
+      },
+      {
+        "movieCd": "20268264",
+        "movieNm": "임영웅ㅣ아임 히어로 더 스타디움 2",
+        "rank": 7,
+        "openDt": "2026-11-18",
+        "audiCnt": 6214,
+        "audiAcc": 118923,
+        "scrnCnt": 114,
+        "showCnt": 207
+      },
+      {
+        "movieCd": "20267121",
+        "movieNm": "헝거게임 50번째 추첨의 날",
+        "rank": 8,
+        "openDt": "2026-11-18",
+        "audiCnt": 5256,
+        "audiAcc": 184624,
+        "scrnCnt": 329,
+        "showCnt": 416
+      },
+      {
+        "movieCd": "20269088",
+        "movieNm": "듄: 파트 2 특별판",
+        "rank": 9,
+        "openDt": "2026-12-02",
+        "audiCnt": 5070,
+        "audiAcc": 26171,
+        "scrnCnt": 25,
+        "showCnt": 87
+      },
+      {
+        "movieCd": "20267586",
+        "movieNm": "뉘른베르크",
+        "rank": 10,
+        "openDt": "2026-12-02",
+        "audiCnt": 3270,
+        "audiAcc": 14036,
+        "scrnCnt": 148,
+        "showCnt": 252
+      }
     ]
   },
-  "lastCollectedKST": "2026-12-06T17:51:27+09:00"
+  "lastCollectedKST": "2026-12-07T18:49:03+09:00"
 }
