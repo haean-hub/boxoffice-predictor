@@ -6732,7 +6732,109 @@
         "scrnCnt": 137,
         "showCnt": 217
       }
+    ],
+    "20261208": [
+      {
+        "movieCd": "20247221",
+        "movieNm": "폭설",
+        "rank": 1,
+        "openDt": "2026-11-18",
+        "audiCnt": 25102,
+        "audiAcc": 1138218,
+        "scrnCnt": 977,
+        "showCnt": 2867
+      },
+      {
+        "movieCd": "20268441",
+        "movieNm": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+        "rank": 2,
+        "openDt": "2026-12-03",
+        "audiCnt": 14533,
+        "audiAcc": 208455,
+        "scrnCnt": 728,
+        "showCnt": 1913
+      },
+      {
+        "movieCd": "20264608",
+        "movieNm": "헥스: 마녀왕국",
+        "rank": 3,
+        "openDt": "2026-11-25",
+        "audiCnt": 8088,
+        "audiAcc": 283954,
+        "scrnCnt": 486,
+        "showCnt": 682
+      },
+      {
+        "movieCd": "20244970",
+        "movieNm": "슬픈 열대",
+        "rank": 4,
+        "openDt": "2026-11-25",
+        "audiCnt": 5319,
+        "audiAcc": 203978,
+        "scrnCnt": 539,
+        "showCnt": 944
+      },
+      {
+        "movieCd": "20267121",
+        "movieNm": "헝거게임 50번째 추첨의 날",
+        "rank": 5,
+        "openDt": "2026-11-18",
+        "audiCnt": 3049,
+        "audiAcc": 190943,
+        "scrnCnt": 300,
+        "showCnt": 384
+      },
+      {
+        "movieCd": "20261807",
+        "movieNm": "극장판 치이카와: 인어 섬의 비밀",
+        "rank": 6,
+        "openDt": "2026-09-30",
+        "audiCnt": 3001,
+        "audiAcc": 3233659,
+        "scrnCnt": 394,
+        "showCnt": 563
+      },
+      {
+        "movieCd": "20267848",
+        "movieNm": "아기상어 크리스마스 스페셜: 산타 선발 대회",
+        "rank": 7,
+        "openDt": "2026-12-05",
+        "audiCnt": 2454,
+        "audiAcc": 38536,
+        "scrnCnt": 152,
+        "showCnt": 203
+      },
+      {
+        "movieCd": "20264836",
+        "movieNm": "머지않아, 이별입니다",
+        "rank": 8,
+        "openDt": "2026-12-02",
+        "audiCnt": 2318,
+        "audiAcc": 23856,
+        "scrnCnt": 336,
+        "showCnt": 438
+      },
+      {
+        "movieCd": "20210087",
+        "movieNm": "듄",
+        "rank": 9,
+        "openDt": "2021-10-20",
+        "audiCnt": 1961,
+        "audiAcc": 1715933,
+        "scrnCnt": 38,
+        "showCnt": 154
+      },
+      {
+        "movieCd": "20264957",
+        "movieNm": "폴2: 데드포인트",
+        "rank": 10,
+        "openDt": "2026-11-11",
+        "audiCnt": 1956,
+        "audiAcc": 299341,
+        "scrnCnt": 175,
+        "showCnt": 214
+      }
     ]
   },
-  "lastCollectedKST": "2026-12-08T20:51:54+09:00"
+  "lastCollectedKST": "2026-12-09T21:45:28+09:00"
 }
