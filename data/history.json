@@ -7045,30 +7045,30 @@
         "movieNm": "폭설",
         "rank": 1,
         "openDt": "2026-11-18",
-        "audiCnt": 28912,
-        "audiAcc": 1225213,
+        "audiCnt": 28917,
+        "audiAcc": 1225218,
         "scrnCnt": 939,
-        "showCnt": 2988
+        "showCnt": 2989
       },
       {
         "movieCd": "20268441",
         "movieNm": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
         "rank": 2,
         "openDt": "2026-12-03",
-        "audiCnt": 17180,
-        "audiAcc": 253668,
-        "scrnCnt": 687,
-        "showCnt": 1760
+        "audiCnt": 17211,
+        "audiAcc": 253699,
+        "scrnCnt": 688,
+        "showCnt": 1761
       },
       {
         "movieCd": "20264608",
         "movieNm": "헥스: 마녀왕국",
         "rank": 3,
         "openDt": "2026-11-25",
-        "audiCnt": 9875,
-        "audiAcc": 309967,
-        "scrnCnt": 461,
-        "showCnt": 632
+        "audiCnt": 10051,
+        "audiAcc": 310143,
+        "scrnCnt": 463,
+        "showCnt": 636
       },
       {
         "movieCd": "20228313",
@@ -7085,8 +7085,8 @@
         "movieNm": "유 캔 씨 에브리씽",
         "rank": 5,
         "openDt": "2026-12-09",
-        "audiCnt": 7464,
-        "audiAcc": 22965,
+        "audiCnt": 7465,
+        "audiAcc": 22966,
         "scrnCnt": 549,
         "showCnt": 997
       },
@@ -7105,10 +7105,10 @@
         "movieNm": "슬픈 열대",
         "rank": 7,
         "openDt": "2026-11-25",
-        "audiCnt": 3382,
-        "audiAcc": 214269,
+        "audiCnt": 3386,
+        "audiAcc": 214273,
         "scrnCnt": 385,
-        "showCnt": 613
+        "showCnt": 614
       },
       {
         "movieCd": "20267121",
@@ -7140,7 +7140,109 @@
         "scrnCnt": 26,
         "showCnt": 79
       }
+    ],
+    "20261212": [
+      {
+        "movieCd": "20268441",
+        "movieNm": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+        "rank": 1,
+        "openDt": "2026-12-03",
+        "audiCnt": 47348,
+        "audiAcc": 301047,
+        "scrnCnt": 855,
+        "showCnt": 2714
+      },
+      {
+        "movieCd": "20247221",
+        "movieNm": "폭설",
+        "rank": 2,
+        "openDt": "2026-11-18",
+        "audiCnt": 45328,
+        "audiAcc": 1270546,
+        "scrnCnt": 947,
+        "showCnt": 3295
+      },
+      {
+        "movieCd": "20261807",
+        "movieNm": "극장판 치이카와: 인어 섬의 비밀",
+        "rank": 3,
+        "openDt": "2026-09-30",
+        "audiCnt": 19420,
+        "audiAcc": 3269579,
+        "scrnCnt": 589,
+        "showCnt": 1071
+      },
+      {
+        "movieCd": "20264608",
+        "movieNm": "헥스: 마녀왕국",
+        "rank": 4,
+        "openDt": "2026-11-25",
+        "audiCnt": 16105,
+        "audiAcc": 326248,
+        "scrnCnt": 652,
+        "showCnt": 1283
+      },
+      {
+        "movieCd": "20268451",
+        "movieNm": "유 캔 씨 에브리씽",
+        "rank": 5,
+        "openDt": "2026-12-09",
+        "audiCnt": 13705,
+        "audiAcc": 36671,
+        "scrnCnt": 557,
+        "showCnt": 1022
+      },
+      {
+        "movieCd": "20228313",
+        "movieNm": "오늘 밤, 세계에서 이 사랑이 사라진다 해도",
+        "rank": 6,
+        "openDt": "2022-11-30",
+        "audiCnt": 13387,
+        "audiAcc": 1310275,
+        "scrnCnt": 532,
+        "showCnt": 887
+      },
+      {
+        "movieCd": "20267848",
+        "movieNm": "아기상어 크리스마스 스페셜: 산타 선발 대회",
+        "rank": 7,
+        "openDt": "2026-12-05",
+        "audiCnt": 9741,
+        "audiAcc": 53562,
+        "scrnCnt": 290,
+        "showCnt": 625
+      },
+      {
+        "movieCd": "20268264",
+        "movieNm": "임영웅ㅣ아임 히어로 더 스타디움 2",
+        "rank": 8,
+        "openDt": "2026-11-18",
+        "audiCnt": 5380,
+        "audiAcc": 132017,
+        "scrnCnt": 87,
+        "showCnt": 151
+      },
+      {
+        "movieCd": "20269088",
+        "movieNm": "듄: 파트 2 특별판",
+        "rank": 9,
+        "openDt": "2026-12-02",
+        "audiCnt": 4683,
+        "audiAcc": 41062,
+        "scrnCnt": 26,
+        "showCnt": 88
+      },
+      {
+        "movieCd": "20267121",
+        "movieNm": "헝거게임 50번째 추첨의 날",
+        "rank": 10,
+        "openDt": "2026-11-18",
+        "audiCnt": 3752,
+        "audiAcc": 203307,
+        "scrnCnt": 236,
+        "showCnt": 321
+      }
     ]
   },
-  "lastCollectedKST": "2026-12-12T01:23:05+09:00"
+  "lastCollectedKST": "2026-12-13T00:35:30+09:00"
 }
