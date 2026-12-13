@@ -7147,8 +7147,8 @@
         "movieNm": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
         "rank": 1,
         "openDt": "2026-12-03",
-        "audiCnt": 47348,
-        "audiAcc": 301047,
+        "audiCnt": 47363,
+        "audiAcc": 301062,
         "scrnCnt": 855,
         "showCnt": 2714
       },
@@ -7157,10 +7157,10 @@
         "movieNm": "폭설",
         "rank": 2,
         "openDt": "2026-11-18",
-        "audiCnt": 45328,
-        "audiAcc": 1270546,
-        "scrnCnt": 947,
-        "showCnt": 3295
+        "audiCnt": 45344,
+        "audiAcc": 1270562,
+        "scrnCnt": 949,
+        "showCnt": 3298
       },
       {
         "movieCd": "20261807",
@@ -7177,9 +7177,9 @@
         "movieNm": "헥스: 마녀왕국",
         "rank": 4,
         "openDt": "2026-11-25",
-        "audiCnt": 16105,
-        "audiAcc": 326248,
-        "scrnCnt": 652,
+        "audiCnt": 16104,
+        "audiAcc": 326247,
+        "scrnCnt": 651,
         "showCnt": 1283
       },
       {
@@ -7187,8 +7187,8 @@
         "movieNm": "유 캔 씨 에브리씽",
         "rank": 5,
         "openDt": "2026-12-09",
-        "audiCnt": 13705,
-        "audiAcc": 36671,
+        "audiCnt": 13703,
+        "audiAcc": 36669,
         "scrnCnt": 557,
         "showCnt": 1022
       },
@@ -7197,8 +7197,8 @@
         "movieNm": "오늘 밤, 세계에서 이 사랑이 사라진다 해도",
         "rank": 6,
         "openDt": "2022-11-30",
-        "audiCnt": 13387,
-        "audiAcc": 1310275,
+        "audiCnt": 13385,
+        "audiAcc": 1310273,
         "scrnCnt": 532,
         "showCnt": 887
       },
@@ -7237,12 +7237,12 @@
         "movieNm": "헝거게임 50번째 추첨의 날",
         "rank": 10,
         "openDt": "2026-11-18",
-        "audiCnt": 3752,
-        "audiAcc": 203307,
-        "scrnCnt": 236,
-        "showCnt": 321
+        "audiCnt": 3757,
+        "audiAcc": 203312,
+        "scrnCnt": 237,
+        "showCnt": 322
       }
     ]
   },
-  "lastCollectedKST": "2026-12-13T00:35:30+09:00"
+  "lastCollectedKST": "2026-12-13T23:26:28+09:00"
 }
