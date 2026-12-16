@@ -7280,7 +7280,7 @@
         "rank": 4,
         "openDt": "2026-11-25",
         "audiCnt": 14590,
-        "audiAcc": 340837,
+        "audiAcc": 340836,
         "scrnCnt": 643,
         "showCnt": 1226
       },
@@ -7402,7 +7402,7 @@
         "rank": 6,
         "openDt": "2026-11-25",
         "audiCnt": 4391,
-        "audiAcc": 345228,
+        "audiAcc": 345227,
         "scrnCnt": 309,
         "showCnt": 394
       },
@@ -7453,48 +7453,48 @@
         "movieNm": "폭설",
         "rank": 1,
         "openDt": "2026-11-18",
-        "audiCnt": 24452,
-        "audiAcc": 1351473,
-        "scrnCnt": 884,
-        "showCnt": 2566
+        "audiCnt": 24490,
+        "audiAcc": 1351511,
+        "scrnCnt": 885,
+        "showCnt": 2577
       },
       {
         "movieCd": "20268441",
         "movieNm": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
         "rank": 2,
         "openDt": "2026-12-03",
-        "audiCnt": 11186,
-        "audiAcc": 365329,
-        "scrnCnt": 636,
-        "showCnt": 1555
+        "audiCnt": 11223,
+        "audiAcc": 365366,
+        "scrnCnt": 638,
+        "showCnt": 1559
       },
       {
         "movieCd": "20228313",
         "movieNm": "오늘 밤, 세계에서 이 사랑이 사라진다 해도",
         "rank": 3,
         "openDt": "2022-11-30",
-        "audiCnt": 6750,
-        "audiAcc": 1335257,
-        "scrnCnt": 481,
-        "showCnt": 790
+        "audiCnt": 6785,
+        "audiAcc": 1335292,
+        "scrnCnt": 486,
+        "showCnt": 796
       },
       {
         "movieCd": "20268451",
         "movieNm": "유 캔 씨 에브리씽",
         "rank": 4,
         "openDt": "2026-12-09",
-        "audiCnt": 6677,
-        "audiAcc": 61668,
+        "audiCnt": 6687,
+        "audiAcc": 61678,
         "scrnCnt": 525,
-        "showCnt": 943
+        "showCnt": 945
       },
       {
         "movieCd": "20264608",
         "movieNm": "헥스: 마녀왕국",
         "rank": 5,
         "openDt": "2026-11-25",
-        "audiCnt": 6330,
-        "audiAcc": 351558,
+        "audiCnt": 6332,
+        "audiAcc": 351559,
         "scrnCnt": 372,
         "showCnt": 484
       },
@@ -7503,8 +7503,8 @@
         "movieNm": "극장판 치이카와: 인어 섬의 비밀",
         "rank": 6,
         "openDt": "2026-09-30",
-        "audiCnt": 4085,
-        "audiAcc": 3299073,
+        "audiCnt": 4096,
+        "audiAcc": 3299084,
         "scrnCnt": 461,
         "showCnt": 664
       },
@@ -7550,5 +7550,5 @@
       }
     ]
   },
-  "lastCollectedKST": "2026-12-16T05:19:08+09:00"
+  "lastCollectedKST": "2026-12-16T21:22:12+09:00"
 }
