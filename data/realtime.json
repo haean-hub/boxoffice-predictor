@@ -43492,6 +43492,1139 @@
           "cumulativeAudience": 1
         }
       ]
+    },
+    {
+      "collectedAtKST": "2026-12-23T04:11:39+09:00",
+      "films": [
+        {
+          "rank": 1,
+          "movieNm": "어벤져스: 둠스데이",
+          "openDt": "2026-12-16",
+          "bookingRate": 55.9,
+          "bookingAudience": 594790,
+          "cumulativeAudience": 3117283
+        },
+        {
+          "rank": 2,
+          "movieNm": "듄: 파트 3",
+          "openDt": "2026-12-16",
+          "bookingRate": 26.8,
+          "bookingAudience": 285022,
+          "cumulativeAudience": 650180
+        },
+        {
+          "rank": 3,
+          "movieNm": "실연당한 사람들을 위한 일곱 시 조찬모임",
+          "openDt": "2026-12-30",
+          "bookingRate": 2.7,
+          "bookingAudience": 28291,
+          "cumulativeAudience": 1209
+        },
+        {
+          "rank": 4,
+          "movieNm": "앵그리버드 3: 버드 아일랜드를 지켜라!",
+          "openDt": "2026-12-24",
+          "bookingRate": 2.3,
+          "bookingAudience": 24782,
+          "cumulativeAudience": 268
+        },
+        {
+          "rank": 5,
+          "movieNm": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+          "openDt": "2026-12-03",
+          "bookingRate": 2.0,
+          "bookingAudience": 20805,
+          "cumulativeAudience": 425994
+        },
+        {
+          "rank": 6,
+          "movieNm": "고딩형사",
+          "openDt": "2027-01-13",
+          "bookingRate": 1.6,
+          "bookingAudience": 16979,
+          "cumulativeAudience": 0
+        },
+        {
+          "rank": 7,
+          "movieNm": "신병 더 무비: 군병원에 귀신이 산다",
+          "openDt": "2026-12-30",
+          "bookingRate": 1.5,
+          "bookingAudience": 15486,
+          "cumulativeAudience": 1812
+        },
+        {
+          "rank": 8,
+          "movieNm": "정가네",
+          "openDt": "2027-01-13",
+          "bookingRate": 0.8,
+          "bookingAudience": 8250,
+          "cumulativeAudience": 0
+        },
+        {
+          "rank": 10,
+          "movieNm": "파더랜드",
+          "openDt": "2026-12-23",
+          "bookingRate": 0.6,
+          "bookingAudience": 5919,
+          "cumulativeAudience": 2202
+        },
+        {
+          "rank": 11,
+          "movieNm": "극장판 치이카와: 인어 섬의 비밀",
+          "openDt": "2026-09-30",
+          "bookingRate": 0.5,
+          "bookingAudience": 5667,
+          "cumulativeAudience": 3314765
+        },
+        {
+          "rank": 12,
+          "movieNm": "유 캔 씨 에브리씽",
+          "openDt": "2026-12-09",
+          "bookingRate": 0.5,
+          "bookingAudience": 5575,
+          "cumulativeAudience": 77783
+        },
+        {
+          "rank": 13,
+          "movieNm": "지우러 가는 길",
+          "openDt": "2026-12-23",
+          "bookingRate": 0.4,
+          "bookingAudience": 4447,
+          "cumulativeAudience": 844
+        },
+        {
+          "rank": 14,
+          "movieNm": "폭설",
+          "openDt": "2026-11-18",
+          "bookingRate": 0.3,
+          "bookingAudience": 3197,
+          "cumulativeAudience": 1382899
+        },
+        {
+          "rank": 15,
+          "movieNm": "뽀로로 극장판 하늘도시 대모험",
+          "openDt": "2027-01-01",
+          "bookingRate": 0.3,
+          "bookingAudience": 3125,
+          "cumulativeAudience": 2785
+        },
+        {
+          "rank": 16,
+          "movieNm": "아기상어 크리스마스 스페셜: 산타 선발 대회",
+          "openDt": "2026-12-05",
+          "bookingRate": 0.3,
+          "bookingAudience": 3100,
+          "cumulativeAudience": 83347
+        },
+        {
+          "rank": 17,
+          "movieNm": "와일드우드",
+          "openDt": "2027-01-06",
+          "bookingRate": 0.3,
+          "bookingAudience": 3053,
+          "cumulativeAudience": 616
+        },
+        {
+          "rank": 19,
+          "movieNm": "인간 초거대 알고리즘: 더 무비",
+          "openDt": "2026-11-25",
+          "bookingRate": 0.1,
+          "bookingAudience": 1430,
+          "cumulativeAudience": 27146
+        },
+        {
+          "rank": 20,
+          "movieNm": "더 폴: 디렉터스 컷",
+          "openDt": "2024-12-25",
+          "bookingRate": 0.1,
+          "bookingAudience": 1325,
+          "cumulativeAudience": 190956
+        },
+        {
+          "rank": 21,
+          "movieNm": "헥스: 마녀왕국",
+          "openDt": "2026-11-25",
+          "bookingRate": 0.1,
+          "bookingAudience": 1211,
+          "cumulativeAudience": 375554
+        },
+        {
+          "rank": 23,
+          "movieNm": "극장판 마법소녀 마도카☆마기카〈발푸르기스의 회천〉",
+          "openDt": "2026-11-04",
+          "bookingRate": 0.1,
+          "bookingAudience": 1120,
+          "cumulativeAudience": 110902
+        },
+        {
+          "rank": 27,
+          "movieNm": "정동원 성탄총동원 더 무비",
+          "openDt": "2024-12-18",
+          "bookingRate": 0.1,
+          "bookingAudience": 758,
+          "cumulativeAudience": 27398
+        },
+        {
+          "rank": 28,
+          "movieNm": "뉘른베르크",
+          "openDt": "2026-12-02",
+          "bookingRate": 0.1,
+          "bookingAudience": 754,
+          "cumulativeAudience": 23994
+        },
+        {
+          "rank": 29,
+          "movieNm": "젠플루언서",
+          "openDt": "2027-01-06",
+          "bookingRate": 0.1,
+          "bookingAudience": 740,
+          "cumulativeAudience": 0
+        },
+        {
+          "rank": 30,
+          "movieNm": "행잉록에서의 소풍: 디렉터스 컷",
+          "openDt": "2026-12-09",
+          "bookingRate": 0.1,
+          "bookingAudience": 620,
+          "cumulativeAudience": 6306
+        },
+        {
+          "rank": 33,
+          "movieNm": "미션산타",
+          "openDt": "2026-12-09",
+          "bookingRate": 0.0,
+          "bookingAudience": 512,
+          "cumulativeAudience": 13557
+        },
+        {
+          "rank": 34,
+          "movieNm": "와일드 호스 나인",
+          "openDt": "2026-11-04",
+          "bookingRate": 0.0,
+          "bookingAudience": 490,
+          "cumulativeAudience": 66543
+        },
+        {
+          "rank": 35,
+          "movieNm": "마우스",
+          "openDt": "2026-12-16",
+          "bookingRate": 0.0,
+          "bookingAudience": 485,
+          "cumulativeAudience": 3213
+        },
+        {
+          "rank": 39,
+          "movieNm": "연평해전",
+          "openDt": "2015-06-24",
+          "bookingRate": 0.0,
+          "bookingAudience": 250,
+          "cumulativeAudience": 6046465
+        },
+        {
+          "rank": 40,
+          "movieNm": "탠저린",
+          "openDt": "2018-01-25",
+          "bookingRate": 0.0,
+          "bookingAudience": 246,
+          "cumulativeAudience": 4896
+        },
+        {
+          "rank": 41,
+          "movieNm": "광야시대",
+          "openDt": "2027-01-27",
+          "bookingRate": 0.0,
+          "bookingAudience": 239,
+          "cumulativeAudience": 467
+        },
+        {
+          "rank": 43,
+          "movieNm": "호루몽",
+          "openDt": "2026-11-11",
+          "bookingRate": 0.0,
+          "bookingAudience": 227,
+          "cumulativeAudience": 36680
+        },
+        {
+          "rank": 45,
+          "movieNm": "나라야마 부시코",
+          "openDt": "1999-10-30",
+          "bookingRate": 0.0,
+          "bookingAudience": 212,
+          "cumulativeAudience": 373
+        },
+        {
+          "rank": 47,
+          "movieNm": "역분사 가족",
+          "openDt": "2027-01-13",
+          "bookingRate": 0.0,
+          "bookingAudience": 202,
+          "cumulativeAudience": 72
+        },
+        {
+          "rank": 49,
+          "movieNm": "장미의 이름",
+          "openDt": "1989-06-03",
+          "bookingRate": 0.0,
+          "bookingAudience": 198,
+          "cumulativeAudience": 6172
+        },
+        {
+          "rank": 55,
+          "movieNm": "미망교실",
+          "openDt": "2026-12-23",
+          "bookingRate": 0.0,
+          "bookingAudience": 165,
+          "cumulativeAudience": 499
+        },
+        {
+          "rank": 58,
+          "movieNm": "헝거게임 50번째 추첨의 날",
+          "openDt": "2026-11-18",
+          "bookingRate": 0.0,
+          "bookingAudience": 153,
+          "cumulativeAudience": 211427
+        },
+        {
+          "rank": 58,
+          "movieNm": "전장의 크리스마스",
+          "openDt": "2024-11-20",
+          "bookingRate": 0.0,
+          "bookingAudience": 153,
+          "cumulativeAudience": 13564
+        },
+        {
+          "rank": 60,
+          "movieNm": "천사의 알",
+          "openDt": "2026-12-30",
+          "bookingRate": 0.0,
+          "bookingAudience": 150,
+          "cumulativeAudience": 126
+        },
+        {
+          "rank": 60,
+          "movieNm": "석류의 빛깔",
+          "openDt": "2025-11-26",
+          "bookingRate": 0.0,
+          "bookingAudience": 150,
+          "cumulativeAudience": 25334
+        },
+        {
+          "rank": 62,
+          "movieNm": "룩백",
+          "openDt": "2026-10-08",
+          "bookingRate": 0.0,
+          "bookingAudience": 147,
+          "cumulativeAudience": 185018
+        },
+        {
+          "rank": 63,
+          "movieNm": "오디세이",
+          "openDt": "2026-08-05",
+          "bookingRate": 0.0,
+          "bookingAudience": 144,
+          "cumulativeAudience": 12384044
+        },
+        {
+          "rank": 65,
+          "movieNm": "스타렛",
+          "openDt": "2014-02-20",
+          "bookingRate": 0.0,
+          "bookingAudience": 137,
+          "cumulativeAudience": 1477
+        },
+        {
+          "rank": 66,
+          "movieNm": "웨어울프",
+          "openDt": "2027-01-13",
+          "bookingRate": 0.0,
+          "bookingAudience": 134,
+          "cumulativeAudience": 0
+        },
+        {
+          "rank": 68,
+          "movieNm": "미스터리 택배",
+          "openDt": "2026-12-30",
+          "bookingRate": 0.0,
+          "bookingAudience": 126,
+          "cumulativeAudience": 0
+        },
+        {
+          "rank": 72,
+          "movieNm": "복수는 나의것",
+          "openDt": "2024-11-06",
+          "bookingRate": 0.0,
+          "bookingAudience": 119,
+          "cumulativeAudience": 2636
+        },
+        {
+          "rank": 76,
+          "movieNm": "완벽한 초대",
+          "openDt": "2026-12-02",
+          "bookingRate": 0.0,
+          "bookingAudience": 111,
+          "cumulativeAudience": 12858
+        },
+        {
+          "rank": 77,
+          "movieNm": "디거",
+          "openDt": "2026-10-03",
+          "bookingRate": 0.0,
+          "bookingAudience": 109,
+          "cumulativeAudience": 109160
+        },
+        {
+          "rank": 78,
+          "movieNm": "간장선생",
+          "openDt": "2001-06-16",
+          "bookingRate": 0.0,
+          "bookingAudience": 108,
+          "cumulativeAudience": 0
+        },
+        {
+          "rank": 80,
+          "movieNm": "열정",
+          "openDt": "2026-12-09",
+          "bookingRate": 0.0,
+          "bookingAudience": 103,
+          "cumulativeAudience": 2910
+        },
+        {
+          "rank": 80,
+          "movieNm": "내 인생을 망친 제인 오스틴",
+          "openDt": "2026-12-09",
+          "bookingRate": 0.0,
+          "bookingAudience": 103,
+          "cumulativeAudience": 2576
+        },
+        {
+          "rank": 83,
+          "movieNm": "드골2: 자유의 시대",
+          "openDt": "2026-11-25",
+          "bookingRate": 0.0,
+          "bookingAudience": 100,
+          "cumulativeAudience": 1818
+        },
+        {
+          "rank": 87,
+          "movieNm": "처녀 자살 소동",
+          "openDt": "2026-11-11",
+          "bookingRate": 0.0,
+          "bookingAudience": 94,
+          "cumulativeAudience": 3539
+        },
+        {
+          "rank": 90,
+          "movieNm": "글로리아!",
+          "openDt": "2026-12-30",
+          "bookingRate": 0.0,
+          "bookingAudience": 92,
+          "cumulativeAudience": 344
+        },
+        {
+          "rank": 94,
+          "movieNm": "대결",
+          "openDt": "1971-01-20",
+          "bookingRate": 0.0,
+          "bookingAudience": 81,
+          "cumulativeAudience": 871
+        },
+        {
+          "rank": 95,
+          "movieNm": "우리는 외계인",
+          "openDt": "2027-01-06",
+          "bookingRate": 0.0,
+          "bookingAudience": 80,
+          "cumulativeAudience": 132
+        },
+        {
+          "rank": 98,
+          "movieNm": "콜드 워",
+          "openDt": "2019-02-07",
+          "bookingRate": 0.0,
+          "bookingAudience": 78,
+          "cumulativeAudience": 29073
+        },
+        {
+          "rank": 101,
+          "movieNm": "두 검사",
+          "openDt": "2026-04-01",
+          "bookingRate": 0.0,
+          "bookingAudience": 65,
+          "cumulativeAudience": 18941
+        },
+        {
+          "rank": 104,
+          "movieNm": "밤을 기다리는 사람들",
+          "openDt": "2026-12-16",
+          "bookingRate": 0.0,
+          "bookingAudience": 60,
+          "cumulativeAudience": 1004
+        },
+        {
+          "rank": 107,
+          "movieNm": "햄넷",
+          "openDt": "2026-02-25",
+          "bookingRate": 0.0,
+          "bookingAudience": 56,
+          "cumulativeAudience": 68049
+        },
+        {
+          "rank": 112,
+          "movieNm": "부활 그 사랑",
+          "openDt": "2026-10-29",
+          "bookingRate": 0.0,
+          "bookingAudience": 46,
+          "cumulativeAudience": 6670
+        },
+        {
+          "rank": 116,
+          "movieNm": "센티멘탈 밸류",
+          "openDt": "2026-02-18",
+          "bookingRate": 0.0,
+          "bookingAudience": 42,
+          "cumulativeAudience": 79829
+        },
+        {
+          "rank": 116,
+          "movieNm": "3학년 2학기",
+          "openDt": "2025-09-03",
+          "bookingRate": 0.0,
+          "bookingAudience": 42,
+          "cumulativeAudience": 28588
+        },
+        {
+          "rank": 116,
+          "movieNm": "프레셔",
+          "openDt": "2026-11-11",
+          "bookingRate": 0.0,
+          "bookingAudience": 42,
+          "cumulativeAudience": 27855
+        },
+        {
+          "rank": 119,
+          "movieNm": "유레카",
+          "openDt": "2026-12-02",
+          "bookingRate": 0.0,
+          "bookingAudience": 41,
+          "cumulativeAudience": 1593
+        },
+        {
+          "rank": 119,
+          "movieNm": "고래의 바다",
+          "openDt": "2026-12-02",
+          "bookingRate": 0.0,
+          "bookingAudience": 41,
+          "cumulativeAudience": 3503
+        },
+        {
+          "rank": 121,
+          "movieNm": "흐르는 여정",
+          "openDt": "2026-10-28",
+          "bookingRate": 0.0,
+          "bookingAudience": 38,
+          "cumulativeAudience": 11423
+        },
+        {
+          "rank": 122,
+          "movieNm": "머지않아, 이별입니다",
+          "openDt": "2026-12-02",
+          "bookingRate": 0.0,
+          "bookingAudience": 36,
+          "cumulativeAudience": 34173
+        },
+        {
+          "rank": 126,
+          "movieNm": "8과 1/2",
+          "openDt": "2025-07-23",
+          "bookingRate": 0.0,
+          "bookingAudience": 33,
+          "cumulativeAudience": 6629
+        },
+        {
+          "rank": 127,
+          "movieNm": "어바웃 타임",
+          "openDt": "2013-12-05",
+          "bookingRate": 0.0,
+          "bookingAudience": 31,
+          "cumulativeAudience": 3455672
+        },
+        {
+          "rank": 129,
+          "movieNm": "마른 잎",
+          "openDt": "2026-11-25",
+          "bookingRate": 0.0,
+          "bookingAudience": 30,
+          "cumulativeAudience": 2058
+        },
+        {
+          "rank": 129,
+          "movieNm": "변이",
+          "openDt": "2026-11-04",
+          "bookingRate": 0.0,
+          "bookingAudience": 30,
+          "cumulativeAudience": 5667
+        },
+        {
+          "rank": 132,
+          "movieNm": "악은 존재하지 않는다",
+          "openDt": "2024-03-27",
+          "bookingRate": 0.0,
+          "bookingAudience": 27,
+          "cumulativeAudience": 47187
+        },
+        {
+          "rank": 133,
+          "movieNm": "레이오버 호텔",
+          "openDt": "2026-11-25",
+          "bookingRate": 0.0,
+          "bookingAudience": 26,
+          "cumulativeAudience": 4920
+        },
+        {
+          "rank": 133,
+          "movieNm": "로슈포르의 숙녀들",
+          "openDt": "2019-08-22",
+          "bookingRate": 0.0,
+          "bookingAudience": 26,
+          "cumulativeAudience": 2783
+        },
+        {
+          "rank": 135,
+          "movieNm": "네 멋대로 해라",
+          "openDt": "2026-01-14",
+          "bookingRate": 0.0,
+          "bookingAudience": 25,
+          "cumulativeAudience": 7608
+        },
+        {
+          "rank": 137,
+          "movieNm": "호프",
+          "openDt": "2026-07-15",
+          "bookingRate": 0.0,
+          "bookingAudience": 24,
+          "cumulativeAudience": 4609102
+        },
+        {
+          "rank": 140,
+          "movieNm": "시라트",
+          "openDt": "2026-01-21",
+          "bookingRate": 0.0,
+          "bookingAudience": 23,
+          "cumulativeAudience": 72391
+        },
+        {
+          "rank": 140,
+          "movieNm": "극장판 래브라도: 망고축제를 지켜라",
+          "openDt": "2026-10-03",
+          "bookingRate": 0.0,
+          "bookingAudience": 23,
+          "cumulativeAudience": 42957
+        },
+        {
+          "rank": 143,
+          "movieNm": "내일의 민재",
+          "openDt": "2026-12-02",
+          "bookingRate": 0.0,
+          "bookingAudience": 22,
+          "cumulativeAudience": 8753
+        },
+        {
+          "rank": 146,
+          "movieNm": "공무도하(公無渡河)",
+          "openDt": "2026-11-25",
+          "bookingRate": 0.0,
+          "bookingAudience": 19,
+          "cumulativeAudience": 849
+        },
+        {
+          "rank": 146,
+          "movieNm": "낮과 밤은 서로에게",
+          "openDt": "2026-11-04",
+          "bookingRate": 0.0,
+          "bookingAudience": 19,
+          "cumulativeAudience": 15392
+        },
+        {
+          "rank": 148,
+          "movieNm": "그로테스크",
+          "openDt": "2026-11-26",
+          "bookingRate": 0.0,
+          "bookingAudience": 17,
+          "cumulativeAudience": 4424
+        },
+        {
+          "rank": 151,
+          "movieNm": "레위기",
+          "openDt": "2026-10-21",
+          "bookingRate": 0.0,
+          "bookingAudience": 15,
+          "cumulativeAudience": 23050
+        },
+        {
+          "rank": 151,
+          "movieNm": "작전명 나이트폴",
+          "openDt": "2026-12-17",
+          "bookingRate": 0.0,
+          "bookingAudience": 15,
+          "cumulativeAudience": 88
+        },
+        {
+          "rank": 156,
+          "movieNm": "나쁜계집애: 달려라 하니",
+          "openDt": "2025-10-07",
+          "bookingRate": 0.0,
+          "bookingAudience": 14,
+          "cumulativeAudience": 71650
+        },
+        {
+          "rank": 156,
+          "movieNm": "나홀로 집에",
+          "openDt": "1991-07-06",
+          "bookingRate": 0.0,
+          "bookingAudience": 14,
+          "cumulativeAudience": 90
+        },
+        {
+          "rank": 160,
+          "movieNm": "국보",
+          "openDt": "2025-11-19",
+          "bookingRate": 0.0,
+          "bookingAudience": 13,
+          "cumulativeAudience": 221982
+        },
+        {
+          "rank": 160,
+          "movieNm": "눈 둘 데가 없네",
+          "openDt": "2026-10-21",
+          "bookingRate": 0.0,
+          "bookingAudience": 13,
+          "cumulativeAudience": 8266
+        },
+        {
+          "rank": 160,
+          "movieNm": "어떻게 해야 했을까?",
+          "openDt": "2026-07-29",
+          "bookingRate": 0.0,
+          "bookingAudience": 13,
+          "cumulativeAudience": 111457
+        },
+        {
+          "rank": 160,
+          "movieNm": "지구 최후의 밤",
+          "openDt": "2019-07-25",
+          "bookingRate": 0.0,
+          "bookingAudience": 13,
+          "cumulativeAudience": 8603
+        },
+        {
+          "rank": 160,
+          "movieNm": "아름다운 초저녁달",
+          "openDt": "2026-11-18",
+          "bookingRate": 0.0,
+          "bookingAudience": 13,
+          "cumulativeAudience": 25451
+        },
+        {
+          "rank": 165,
+          "movieNm": "겨울날들",
+          "openDt": "2026-12-30",
+          "bookingRate": 0.0,
+          "bookingAudience": 12,
+          "cumulativeAudience": 232
+        },
+        {
+          "rank": 165,
+          "movieNm": "사랑은 낙엽을 타고",
+          "openDt": "2023-12-20",
+          "bookingRate": 0.0,
+          "bookingAudience": 12,
+          "cumulativeAudience": 28398
+        },
+        {
+          "rank": 165,
+          "movieNm": "청어",
+          "openDt": "2026-12-09",
+          "bookingRate": 0.0,
+          "bookingAudience": 12,
+          "cumulativeAudience": 11185
+        },
+        {
+          "rank": 170,
+          "movieNm": "6번 칸",
+          "openDt": "2023-03-08",
+          "bookingRate": 0.0,
+          "bookingAudience": 11,
+          "cumulativeAudience": 8776
+        },
+        {
+          "rank": 170,
+          "movieNm": "유레카",
+          "openDt": "2026-05-27",
+          "bookingRate": 0.0,
+          "bookingAudience": 11,
+          "cumulativeAudience": 12955
+        },
+        {
+          "rank": 170,
+          "movieNm": "존 오브 인터레스트",
+          "openDt": "2024-06-05",
+          "bookingRate": 0.0,
+          "bookingAudience": 11,
+          "cumulativeAudience": 208113
+        },
+        {
+          "rank": 170,
+          "movieNm": "헤븐 노우즈 왓",
+          "openDt": "2026-10-14",
+          "bookingRate": 0.0,
+          "bookingAudience": 11,
+          "cumulativeAudience": 3344
+        },
+        {
+          "rank": 175,
+          "movieNm": "베리 베리 스트레인지 러브",
+          "openDt": "2026-11-11",
+          "bookingRate": 0.0,
+          "bookingAudience": 10,
+          "cumulativeAudience": 616
+        },
+        {
+          "rank": 175,
+          "movieNm": "카메라를 멈추면 안 돼!",
+          "openDt": "2018-08-23",
+          "bookingRate": 0.0,
+          "bookingAudience": 10,
+          "cumulativeAudience": 22819
+        },
+        {
+          "rank": 175,
+          "movieNm": "바람이 전하는 말",
+          "openDt": "2025-11-05",
+          "bookingRate": 0.0,
+          "bookingAudience": 10,
+          "cumulativeAudience": 12005
+        },
+        {
+          "rank": 179,
+          "movieNm": "윤희에게",
+          "openDt": "2019-11-14",
+          "bookingRate": 0.0,
+          "bookingAudience": 9,
+          "cumulativeAudience": 126143
+        },
+        {
+          "rank": 179,
+          "movieNm": "붉은 사막",
+          "openDt": "2023-07-26",
+          "bookingRate": 0.0,
+          "bookingAudience": 9,
+          "cumulativeAudience": 2334
+        },
+        {
+          "rank": 179,
+          "movieNm": "그래도, 사랑해.",
+          "openDt": "2026-12-30",
+          "bookingRate": 0.0,
+          "bookingAudience": 9,
+          "cumulativeAudience": 591
+        },
+        {
+          "rank": 179,
+          "movieNm": "암살자(들)",
+          "openDt": "2026-09-23",
+          "bookingRate": 0.0,
+          "bookingAudience": 9,
+          "cumulativeAudience": 3497385
+        },
+        {
+          "rank": 179,
+          "movieNm": "흙",
+          "openDt": "1978-03-25",
+          "bookingRate": 0.0,
+          "bookingAudience": 9,
+          "cumulativeAudience": 12
+        },
+        {
+          "rank": 187,
+          "movieNm": "그린 북",
+          "openDt": "2019-01-09",
+          "bookingRate": 0.0,
+          "bookingAudience": 8,
+          "cumulativeAudience": 448345
+        },
+        {
+          "rank": 187,
+          "movieNm": "슬픈 열대",
+          "openDt": "2026-11-25",
+          "bookingRate": 0.0,
+          "bookingAudience": 8,
+          "cumulativeAudience": 224401
+        },
+        {
+          "rank": 187,
+          "movieNm": "코리안 블랙 아이즈",
+          "openDt": "2026-11-11",
+          "bookingRate": 0.0,
+          "bookingAudience": 8,
+          "cumulativeAudience": 773
+        },
+        {
+          "rank": 191,
+          "movieNm": "완벽한 집",
+          "openDt": "2026-11-25",
+          "bookingRate": 0.0,
+          "bookingAudience": 7,
+          "cumulativeAudience": 28769
+        },
+        {
+          "rank": 191,
+          "movieNm": "육체의 약속",
+          "openDt": "1975-07-26",
+          "bookingRate": 0.0,
+          "bookingAudience": 7,
+          "cumulativeAudience": 1842
+        },
+        {
+          "rank": 194,
+          "movieNm": "스크루지: 크리스마스 캐럴",
+          "openDt": "2026-11-11",
+          "bookingRate": 0.0,
+          "bookingAudience": 6,
+          "cumulativeAudience": 39236
+        },
+        {
+          "rank": 194,
+          "movieNm": "패터슨",
+          "openDt": "2017-12-21",
+          "bookingRate": 0.0,
+          "bookingAudience": 6,
+          "cumulativeAudience": 70390
+        },
+        {
+          "rank": 198,
+          "movieNm": "스틸레이",
+          "openDt": "2026-10-21",
+          "bookingRate": 0.0,
+          "bookingAudience": 5,
+          "cumulativeAudience": 5497
+        },
+        {
+          "rank": 198,
+          "movieNm": "지느러미",
+          "openDt": "2026-07-22",
+          "bookingRate": 0.0,
+          "bookingAudience": 5,
+          "cumulativeAudience": 9824
+        },
+        {
+          "rank": 198,
+          "movieNm": "여행과 나날",
+          "openDt": "2025-12-10",
+          "bookingRate": 0.0,
+          "bookingAudience": 5,
+          "cumulativeAudience": 66616
+        },
+        {
+          "rank": 198,
+          "movieNm": "움베르토 에코. 세계의 도서관",
+          "openDt": "2024-12-11",
+          "bookingRate": 0.0,
+          "bookingAudience": 5,
+          "cumulativeAudience": 1950
+        },
+        {
+          "rank": 198,
+          "movieNm": "서울의 밤",
+          "openDt": "2026-12-03",
+          "bookingRate": 0.0,
+          "bookingAudience": 5,
+          "cumulativeAudience": 10909
+        },
+        {
+          "rank": 198,
+          "movieNm": "사진의 얼굴",
+          "openDt": "2026-09-02",
+          "bookingRate": 0.0,
+          "bookingAudience": 5,
+          "cumulativeAudience": 10021
+        },
+        {
+          "rank": 198,
+          "movieNm": "하녀",
+          "openDt": "1960-11-03",
+          "bookingRate": 0.0,
+          "bookingAudience": 5,
+          "cumulativeAudience": 11494
+        },
+        {
+          "rank": 198,
+          "movieNm": "비스트헌터: 배틀정글",
+          "openDt": "2026-12-09",
+          "bookingRate": 0.0,
+          "bookingAudience": 5,
+          "cumulativeAudience": 192
+        },
+        {
+          "rank": 198,
+          "movieNm": "패러렐 테일즈: 데칼로그",
+          "openDt": "2026-12-02",
+          "bookingRate": 0.0,
+          "bookingAudience": 5,
+          "cumulativeAudience": 4130
+        },
+        {
+          "rank": 210,
+          "movieNm": "바튼 아카데미",
+          "openDt": "2024-02-21",
+          "bookingRate": 0.0,
+          "bookingAudience": 4,
+          "cumulativeAudience": 31646
+        },
+        {
+          "rank": 210,
+          "movieNm": "쥬만지: 오픈 월드",
+          "openDt": "2027-01-13",
+          "bookingRate": 0.0,
+          "bookingAudience": 4,
+          "cumulativeAudience": 0
+        },
+        {
+          "rank": 210,
+          "movieNm": "하트 오브 비스트",
+          "openDt": "2026-10-28",
+          "bookingRate": 0.0,
+          "bookingAudience": 4,
+          "cumulativeAudience": 486096
+        },
+        {
+          "rank": 210,
+          "movieNm": "폴2: 데드포인트",
+          "openDt": "2026-11-11",
+          "bookingRate": 0.0,
+          "bookingAudience": 4,
+          "cumulativeAudience": 305711
+        },
+        {
+          "rank": 210,
+          "movieNm": "매쉬빌",
+          "openDt": "2026-10-28",
+          "bookingRate": 0.0,
+          "bookingAudience": 4,
+          "cumulativeAudience": 1544
+        },
+        {
+          "rank": 215,
+          "movieNm": "한국이 싫어서",
+          "openDt": "2024-08-28",
+          "bookingRate": 0.0,
+          "bookingAudience": 3,
+          "cumulativeAudience": 62094
+        },
+        {
+          "rank": 215,
+          "movieNm": "반금련",
+          "openDt": "1981-03-13",
+          "bookingRate": 0.0,
+          "bookingAudience": 3,
+          "cumulativeAudience": 1664
+        },
+        {
+          "rank": 215,
+          "movieNm": "레이 건",
+          "openDt": "2026-12-02",
+          "bookingRate": 0.0,
+          "bookingAudience": 3,
+          "cumulativeAudience": 2167
+        },
+        {
+          "rank": 215,
+          "movieNm": "파계",
+          "openDt": "1974-11-09",
+          "bookingRate": 0.0,
+          "bookingAudience": 3,
+          "cumulativeAudience": 23
+        },
+        {
+          "rank": 215,
+          "movieNm": "살인나비를 쫓는 여자",
+          "openDt": "1979-12-08",
+          "bookingRate": 0.0,
+          "bookingAudience": 3,
+          "cumulativeAudience": 429
+        },
+        {
+          "rank": 226,
+          "movieNm": "미드 90",
+          "openDt": "2019-09-25",
+          "bookingRate": 0.0,
+          "bookingAudience": 2,
+          "cumulativeAudience": 20547
+        },
+        {
+          "rank": 226,
+          "movieNm": "돼지가 우물에 빠진 날",
+          "openDt": "1996-05-15",
+          "bookingRate": 0.0,
+          "bookingAudience": 2,
+          "cumulativeAudience": 422
+        },
+        {
+          "rank": 226,
+          "movieNm": "너와 나",
+          "openDt": "2023-10-25",
+          "bookingRate": 0.0,
+          "bookingAudience": 2,
+          "cumulativeAudience": 41783
+        },
+        {
+          "rank": 226,
+          "movieNm": "인 디 아일",
+          "openDt": "2018-11-22",
+          "bookingRate": 0.0,
+          "bookingAudience": 2,
+          "cumulativeAudience": 10396
+        },
+        {
+          "rank": 234,
+          "movieNm": "셀린느와 줄리 배 타러 가다",
+          "openDt": "2026-09-30",
+          "bookingRate": 0.0,
+          "bookingAudience": 1,
+          "cumulativeAudience": 3343
+        },
+        {
+          "rank": 234,
+          "movieNm": "어머니의 가계부",
+          "openDt": "2026-10-28",
+          "bookingRate": 0.0,
+          "bookingAudience": 1,
+          "cumulativeAudience": 1456
+        },
+        {
+          "rank": 234,
+          "movieNm": "류이치 사카모토: 오퍼스",
+          "openDt": "2023-12-27",
+          "bookingRate": 0.0,
+          "bookingAudience": 1,
+          "cumulativeAudience": 57232
+        },
+        {
+          "rank": 234,
+          "movieNm": "장님 버드나무와 잠자는 여자",
+          "openDt": "2026-10-28",
+          "bookingRate": 0.0,
+          "bookingAudience": 1,
+          "cumulativeAudience": 1742
+        },
+        {
+          "rank": 234,
+          "movieNm": "스와핑 커플 2",
+          "openDt": "2026-10-29",
+          "bookingRate": 0.0,
+          "bookingAudience": 1,
+          "cumulativeAudience": 1
+        }
+      ]
     }
   ]
 }
