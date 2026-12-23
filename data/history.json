@@ -7963,8 +7963,8 @@
         "movieNm": "어벤져스: 둠스데이",
         "rank": 1,
         "openDt": "2026-12-16",
-        "audiCnt": 580883,
-        "audiAcc": 2777996,
+        "audiCnt": 580882,
+        "audiAcc": 2777995,
         "scrnCnt": 2428,
         "showCnt": 10283
       },
@@ -7973,8 +7973,8 @@
         "movieNm": "듄: 파트 3",
         "rank": 2,
         "openDt": "2026-12-16",
-        "audiCnt": 130810,
-        "audiAcc": 547772,
+        "audiCnt": 130807,
+        "audiAcc": 547770,
         "scrnCnt": 872,
         "showCnt": 2852
       },
@@ -8065,8 +8065,8 @@
         "movieNm": "어벤져스: 둠스데이",
         "rank": 1,
         "openDt": "2026-12-16",
-        "audiCnt": 184952,
-        "audiAcc": 2962948,
+        "audiCnt": 184957,
+        "audiAcc": 2962952,
         "scrnCnt": 2287,
         "showCnt": 8868
       },
@@ -8075,8 +8075,8 @@
         "movieNm": "듄: 파트 3",
         "rank": 2,
         "openDt": "2026-12-16",
-        "audiCnt": 53459,
-        "audiAcc": 601231,
+        "audiCnt": 53460,
+        "audiAcc": 601230,
         "scrnCnt": 894,
         "showCnt": 2789
       },
@@ -8160,7 +8160,109 @@
         "scrnCnt": 83,
         "showCnt": 86
       }
+    ],
+    "20261222": [
+      {
+        "movieCd": "20250808",
+        "movieNm": "어벤져스: 둠스데이",
+        "rank": 1,
+        "openDt": "2026-12-16",
+        "audiCnt": 154397,
+        "audiAcc": 3117349,
+        "scrnCnt": 2310,
+        "showCnt": 8670
+      },
+      {
+        "movieCd": "20262701",
+        "movieNm": "듄: 파트 3",
+        "rank": 2,
+        "openDt": "2026-12-16",
+        "audiCnt": 48958,
+        "audiAcc": 650188,
+        "scrnCnt": 944,
+        "showCnt": 2812
+      },
+      {
+        "movieCd": "20268441",
+        "movieNm": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+        "rank": 3,
+        "openDt": "2026-12-03",
+        "audiCnt": 4802,
+        "audiAcc": 425994,
+        "scrnCnt": 360,
+        "showCnt": 455
+      },
+      {
+        "movieCd": "20247221",
+        "movieNm": "폭설",
+        "rank": 4,
+        "openDt": "2026-11-18",
+        "audiCnt": 4174,
+        "audiAcc": 1382905,
+        "scrnCnt": 358,
+        "showCnt": 431
+      },
+      {
+        "movieCd": "20264608",
+        "movieNm": "헥스: 마녀왕국",
+        "rank": 5,
+        "openDt": "2026-11-25",
+        "audiCnt": 3536,
+        "audiAcc": 375556,
+        "scrnCnt": 92,
+        "showCnt": 99
+      },
+      {
+        "movieCd": "20268264",
+        "movieNm": "임영웅ㅣ아임 히어로 더 스타디움 2",
+        "rank": 6,
+        "openDt": "2026-11-18",
+        "audiCnt": 2360,
+        "audiAcc": 151870,
+        "scrnCnt": 21,
+        "showCnt": 28
+      },
+      {
+        "movieCd": "20268451",
+        "movieNm": "유 캔 씨 에브리씽",
+        "rank": 7,
+        "openDt": "2026-12-09",
+        "audiCnt": 2279,
+        "audiAcc": 77781,
+        "scrnCnt": 86,
+        "showCnt": 102
+      },
+      {
+        "movieCd": "20267848",
+        "movieNm": "아기상어 크리스마스 스페셜: 산타 선발 대회",
+        "rank": 8,
+        "openDt": "2026-12-05",
+        "audiCnt": 1658,
+        "audiAcc": 83347,
+        "scrnCnt": 83,
+        "showCnt": 89
+      },
+      {
+        "movieCd": "20261807",
+        "movieNm": "극장판 치이카와: 인어 섬의 비밀",
+        "rank": 9,
+        "openDt": "2026-09-30",
+        "audiCnt": 1453,
+        "audiAcc": 3314767,
+        "scrnCnt": 120,
+        "showCnt": 137
+      },
+      {
+        "movieCd": "20240822",
+        "movieNm": "실연당한 사람들을 위한 일곱 시 조찬모임",
+        "rank": 10,
+        "openDt": "2026-12-30",
+        "audiCnt": 920,
+        "audiAcc": 1209,
+        "scrnCnt": 4,
+        "showCnt": 4
+      }
     ]
   },
-  "lastCollectedKST": "2026-12-22T16:31:28+09:00"
+  "lastCollectedKST": "2026-12-23T16:14:16+09:00"
 }
