@@ -8576,7 +8576,7 @@
         "rank": 1,
         "openDt": "2026-12-16",
         "audiCnt": 333603,
-        "audiAcc": 4360982,
+        "audiAcc": 4360979,
         "scrnCnt": 2181,
         "showCnt": 9083
       },
@@ -8605,18 +8605,18 @@
         "movieNm": "앵그리버드 3: 버드 아일랜드를 지켜라!",
         "rank": 4,
         "openDt": "2026-12-24",
-        "audiCnt": 18155,
-        "audiAcc": 65815,
-        "scrnCnt": 595,
-        "showCnt": 975
+        "audiCnt": 18176,
+        "audiAcc": 65895,
+        "scrnCnt": 600,
+        "showCnt": 980
       },
       {
         "movieCd": "20261807",
         "movieNm": "극장판 치이카와: 인어 섬의 비밀",
         "rank": 5,
         "openDt": "2026-09-30",
-        "audiCnt": 11851,
-        "audiAcc": 3350256,
+        "audiCnt": 11850,
+        "audiAcc": 3350255,
         "scrnCnt": 288,
         "showCnt": 408
       },
@@ -8646,7 +8646,7 @@
         "rank": 8,
         "openDt": "2026-11-18",
         "audiCnt": 3743,
-        "audiAcc": 1401680,
+        "audiAcc": 1401658,
         "scrnCnt": 213,
         "showCnt": 251
       },
@@ -8666,7 +8666,7 @@
         "rank": 10,
         "openDt": "2026-12-05",
         "audiCnt": 3004,
-        "audiAcc": 96904,
+        "audiAcc": 96886,
         "scrnCnt": 175,
         "showCnt": 210
       }
@@ -8678,7 +8678,7 @@
         "rank": 1,
         "openDt": "2026-12-16",
         "audiCnt": 226787,
-        "audiAcc": 4587769,
+        "audiAcc": 4587766,
         "scrnCnt": 2138,
         "showCnt": 8341
       },
@@ -8687,8 +8687,8 @@
         "movieNm": "듄: 파트 3",
         "rank": 2,
         "openDt": "2026-12-16",
-        "audiCnt": 98852,
-        "audiAcc": 1177427,
+        "audiCnt": 98850,
+        "audiAcc": 1177425,
         "scrnCnt": 989,
         "showCnt": 2896
       },
@@ -8707,10 +8707,10 @@
         "movieNm": "앵그리버드 3: 버드 아일랜드를 지켜라!",
         "rank": 4,
         "openDt": "2026-12-24",
-        "audiCnt": 15767,
-        "audiAcc": 81582,
-        "scrnCnt": 575,
-        "showCnt": 902
+        "audiCnt": 15787,
+        "audiAcc": 81682,
+        "scrnCnt": 579,
+        "showCnt": 906
       },
       {
         "movieCd": "20261807",
@@ -8718,7 +8718,7 @@
         "rank": 5,
         "openDt": "2026-09-30",
         "audiCnt": 10812,
-        "audiAcc": 3361068,
+        "audiAcc": 3361067,
         "scrnCnt": 303,
         "showCnt": 424
       },
@@ -8738,7 +8738,7 @@
         "rank": 7,
         "openDt": "2026-11-18",
         "audiCnt": 3391,
-        "audiAcc": 1405071,
+        "audiAcc": 1405049,
         "scrnCnt": 224,
         "showCnt": 273
       },
@@ -8768,11 +8768,113 @@
         "rank": 10,
         "openDt": "2026-12-05",
         "audiCnt": 2349,
-        "audiAcc": 99253,
+        "audiAcc": 99235,
         "scrnCnt": 163,
         "showCnt": 193
       }
+    ],
+    "20261228": [
+      {
+        "movieCd": "20250808",
+        "movieNm": "어벤져스: 둠스데이",
+        "rank": 1,
+        "openDt": "2026-12-16",
+        "audiCnt": 90041,
+        "audiAcc": 4677807,
+        "scrnCnt": 1972,
+        "showCnt": 7140
+      },
+      {
+        "movieCd": "20262701",
+        "movieNm": "듄: 파트 3",
+        "rank": 2,
+        "openDt": "2026-12-16",
+        "audiCnt": 47638,
+        "audiAcc": 1225063,
+        "scrnCnt": 954,
+        "showCnt": 2843
+      },
+      {
+        "movieCd": "20268441",
+        "movieNm": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+        "rank": 3,
+        "openDt": "2026-12-03",
+        "audiCnt": 7432,
+        "audiAcc": 557238,
+        "scrnCnt": 451,
+        "showCnt": 761
+      },
+      {
+        "movieCd": "20264944",
+        "movieNm": "앵그리버드 3: 버드 아일랜드를 지켜라!",
+        "rank": 4,
+        "openDt": "2026-12-24",
+        "audiCnt": 4905,
+        "audiAcc": 86587,
+        "scrnCnt": 422,
+        "showCnt": 584
+      },
+      {
+        "movieCd": "20268451",
+        "movieNm": "유 캔 씨 에브리씽",
+        "rank": 5,
+        "openDt": "2026-12-09",
+        "audiCnt": 3215,
+        "audiAcc": 100342,
+        "scrnCnt": 117,
+        "showCnt": 160
+      },
+      {
+        "movieCd": "20247221",
+        "movieNm": "폭설",
+        "rank": 6,
+        "openDt": "2026-11-18",
+        "audiCnt": 2860,
+        "audiAcc": 1407909,
+        "scrnCnt": 265,
+        "showCnt": 334
+      },
+      {
+        "movieCd": "20261807",
+        "movieNm": "극장판 치이카와: 인어 섬의 비밀",
+        "rank": 7,
+        "openDt": "2026-09-30",
+        "audiCnt": 2785,
+        "audiAcc": 3363852,
+        "scrnCnt": 229,
+        "showCnt": 283
+      },
+      {
+        "movieCd": "20240822",
+        "movieNm": "실연당한 사람들을 위한 일곱 시 조찬모임",
+        "rank": 8,
+        "openDt": "2026-12-30",
+        "audiCnt": 2462,
+        "audiAcc": 14321,
+        "scrnCnt": 11,
+        "showCnt": 11
+      },
+      {
+        "movieCd": "20030404",
+        "movieNm": "러브 액츄얼리",
+        "rank": 9,
+        "openDt": "2003-12-05",
+        "audiCnt": 2013,
+        "audiAcc": 358174,
+        "scrnCnt": 181,
+        "showCnt": 273
+      },
+      {
+        "movieCd": "20215830",
+        "movieNm": "정가네",
+        "rank": 10,
+        "openDt": "2027-01-13",
+        "audiCnt": 1478,
+        "audiAcc": 1478,
+        "scrnCnt": 8,
+        "showCnt": 8
+      }
     ]
   },
-  "lastCollectedKST": "2026-12-28T17:04:59+09:00"
+  "lastCollectedKST": "2026-12-29T17:19:54+09:00"
 }
